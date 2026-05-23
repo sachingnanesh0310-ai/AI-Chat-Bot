@@ -1,0 +1,50 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["Hi", "Hello", "Hey", "Good morning"],
+      "responses": [
+        "Hello! How can I help you?",
+        "Hi there! Welcome.",
+        "Hey! Ask me anything."
+      ]
+    },
+    {
+      "tag": "about",
+      "patterns": [
+        "What is your name?",
+        "Who are you?",
+        "Tell me about yourself"
+      ],
+      "responses": [
+        "I am an AI-powered chatbot.",
+        "I help users instantly on websites."
+      ]
+    },
+    {
+      "tag": "services",
+      "patterns": [
+        "What services do you provide?",
+        "What can you do?",
+        "Features"
+      ],
+      "responses": [
+        "I provide instant AI chatbot services.",
+        "I can answer customer questions quickly."
+      ]
+    },
+    {
+      "tag": "bye",
+      "patterns": [
+        "Bye",
+        "Goodbye",
+        "See you later"
+      ],
+      "responses": [
+        "Goodbye!",
+        "Have a great day!",
+        "See you soon!"
+      ]
+    }
+  ]
+}
